@@ -13,7 +13,7 @@
   <img src="Certs/eJPT.png" alt="eJPT" width="100">
   <img src="Certs/ICCA.png" alt="eJPT" width="100">
   <img src="Certs/crta.png" alt="CRTA" width="125">
-  <img src="Certs/Web-RTA.png" alt="Web-RTA" width="125">
+  <img src="Certs/Web-RTA.png" alt="Web-RTA" width="110">
 
 ---
 
