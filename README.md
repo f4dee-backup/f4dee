@@ -7,13 +7,13 @@
 ---
 
 ## Certifications
-
-<div style="text-align: center;">
-  <img src="Certs/ethical-hacker-cisco.png" alt="Cisco Certified Ethical Hacker" width="95">
-  <img src="Certs/eJPT.png" alt="eJPT" width="100">
-  <img src="Certs/ICCA.png" alt="eJPT" width="100">
-  <img src="Certs/crta.png" alt="CRTA" width="125">
-  <img src="Certs/Web-RTA.png" alt="Web-RTA" width="110">
+<p align="left">
+  <img src="Certs/ethical-hacker-cisco.png" alt="Cisco Ethical Hacker" height="120" align="middle">
+  <img src="Certs/eJPT.png" alt="eJPT" height="120" align="middle">
+  <img src="Certs/ICCA.png" alt="ICCA" height="120" align="middle">
+  <img src="Certs/crta.png" alt="CRTA" height="120" align="middle">
+  <img src="Certs/Web-RTA.png" alt="Web-RTA" height="120" align="middle">
+</p>
 
 ---
 
