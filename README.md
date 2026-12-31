@@ -1,8 +1,9 @@
-# f4dee
+# Fadee Jahyr Herrera Alcántara (f4dee)
 
-🔐 Estudiante de ciberseguridad, en constante aprendizaje enfocado al Pentesting.
-📝 Publico writeups, notas y otros recursos en mi blog personal: [f4dee-backup.github.io](https://f4dee-backup.github.io)
-🛠️ Aquí encontrarás PoCs y herramientas. [GitHub](https://github.com/f4dee-backup)
+🔐 Estudiante de ciberseguridad enfocado en penstesting y en aprendizaje constante.
+📝 Publico writeups, notas y otros recursos en mi blog: [f4dee-backup.github.io](https://f4dee-backup.github.io)
+🛠️ Aquí comparto PoCs y herramientas. [GitHub](https://github.com/f4dee-backup)
+🔗 [LinkedIn](https://www.linkedin.com/in/fadee-jahyr-herrera-alc%C3%A1ntara-0710a93b7/) · [GitHub](https://github.com/f4dee-backup) · [Blog](https://f4dee-backup.github.io)
 
 ---
 
@@ -24,4 +25,5 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" width="45" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" width="45" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" />
 </p>
